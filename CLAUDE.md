@@ -1,6 +1,6 @@
 # ai-vehicleshop
 
-Vehicle shops: a catalog (model, price, category) and shops that sell some categories, with a preview vehicle under a camera, colour swatches and delivery outside. Depends on ai-core (money, prompts, admin panel) and ai-vehicles (creating and spawning the bought vehicle).
+Vehicle shops: a catalog (model, price, category) and shops that sell some categories, with a preview vehicle under a camera, colour swatches and delivery outside. Depends on ai-core (money, admin panel), ai-lib's UI (prompts) and ai-vehicles (creating and spawning the bought vehicle).
 
 ## Decisions
 
