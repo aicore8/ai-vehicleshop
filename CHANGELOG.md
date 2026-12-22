@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.8](https://github.com/aicore8/ai-vehicleshop/compare/v0.1.7...v0.1.8) (2026-12-22)
+
+
+### Performance
+
+* **ui:** ship the variable Inter and Unbounded fonts, 11 font files instead of 64 ([a027f96](https://github.com/aicore8/ai-vehicleshop/commit/a027f96af9f97515dc3c133d6cc18466a1eccf62))
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([9c77148](https://github.com/aicore8/ai-vehicleshop/commit/9c771481b8b9e8cf6c9468463ba3ceb954228b22))
+
 ## [0.1.7](https://github.com/aicore8/ai-vehicleshop/compare/v0.1.6...v0.1.7) (2026-11-18)
 
 
